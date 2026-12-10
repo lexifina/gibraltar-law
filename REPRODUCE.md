@@ -143,7 +143,7 @@ Problems the build found in the source (empty means none):
 
 ## What an AI model did
 
-Built on 2026-10-28 in **Claude Code** by the model **Claude Sonnet 5.5** (`claude-sonnet-5-5`), working from a brief by the
+Built on 2026-10-28 in **an AI model** by an AI model, working from a brief by the
 user at Lexifina. The model researched the source, wrote all the code here (`tools/build.py`, `reproduce.py`,
 `check_repo.py`, `test_repo.py`, `on_date.py`), the README, the licence note and this file, ran the commands above and
 checked the results. It did **not** write or edit any legal text: every word, date and title is copied by the script from
